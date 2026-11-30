@@ -337,5 +337,23 @@
   ],
   "paginas": 136,
   "elaborado": "2026-11-27"
+ },
+ "2026-11-27": {
+  "archivo": "Consolidado/Consolidado_Programas_2026-11-29.pdf",
+  "corte": "2026-11-29",
+  "entradas": {
+   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-27.pdf": "b230d0b8a05b8a3c833d30362d4f398163cfc88641c575a2a2b8ea0c491cc81c",
+   "Vivalavi/Vivalavi_Desempeno_2026-11-27.pdf": "4f9fdb6ac955c99adcf84940cd143b44e5fad322fa71eb8d7a861fcc8a318368",
+   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-27.pdf": "b3f60669dda7a9a83cac0d0cf20e6bb2e18f53db9792790b8cf558395ddaca5e",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-27.pdf": "95bafe661f1cb6beef785bcc19a9ae51e233daa9e48f22d15e84edb874f4cee4",
+   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-27.pdf": "537d76235f716eb728d1be1517922515694d3aaf490f4921c2c1f701a48bd605",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-27.pdf": "f07dc91edb0ff0795abed7c0cc210afb078498578e2718f2b7fc7ccf73f461ed",
+   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-29.pdf": "165b1aa8407476e7fd7e63988985cd30f9770928c6de73f436b837cf89a4cb75"
+  },
+  "omitidos": [
+   "C4 en Alerta"
+  ],
+  "paginas": 136,
+  "elaborado": "2026-11-30"
  }
 }
