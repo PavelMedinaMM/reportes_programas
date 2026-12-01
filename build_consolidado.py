@@ -40,6 +40,7 @@ PROGRAMAS = [
     ("Vivalavi", "VLV"),
     ("Telediario_Vespertino", "TDV"),
     ("Tocando_al_Corazon", "TAC"),
+    ("D5A7", "D5A7"),
     ("C4_en_Alerta", "C4"),
     ("Telediario_Nocturno", "TDN"),
     ("Cuando_los_Angeles_Caen", "CLAC"),
@@ -100,6 +101,11 @@ def parse_report(path):
         if mm:
             plazas[p] = (mm.group(1), mm.group(2) + ".°")
     nota = None
+    if not plazas:  # D5A7: solo Monterrey; share acumulado desde el estreno
+        mm = re.search(r"^([\d.]+%)\nDesde el estreno · (\d+)\.° lugar", resumen, re.M)
+        if mm:
+            plazas["Monterrey"] = (mm.group(1), mm.group(2) + ".°")
+            nota = "desde el estreno"
     if not plazas:  # formato semanal (Rumbo al Campeonato, solo CDMX)
         mm = re.search(r"(\w+) \((\d+) domingos?\): ([\d.]+%), (\d+)\.° lugar", resumen)
         if mm:
@@ -215,7 +221,7 @@ def build_front(reps, W, H, elaborado, F, FB, first_pages, dia, omitidos):
     for p in PLAZAS:
         c.drawRightString(cols[p] + 70, yh, p.upper())
     c.drawRightString(cols["pag"], yh, "PÁG.")
-    row_h = 43; y0 = yh - 10
+    y0 = yh - 10; row_h = min(43, (y0 - 92) / max(len(reps), 1))
     rects = []
     for i, r in enumerate(reps):
         top = y0 - i * row_h; bot = top - row_h
@@ -241,7 +247,7 @@ def build_front(reps, W, H, elaborado, F, FB, first_pages, dia, omitidos):
         rects.append((38, bot, W - 38, top))
     c.setStrokeColor(LINE); c.setLineWidth(0.6); c.line(38, y0 - len(reps) * row_h, W - 38, y0 - len(reps) * row_h)
     c.setFillColor(GREY); c.setFont(F, 8)
-    c.drawString(38, 64, "Fuente: HR Media. Share = % sobre TV abierta en los minutos del programa. Rumbo al Campeonato: solo CDMX, share del mes en curso (domingos). "
+    c.drawString(38, 64, "Fuente: HR Media. Share = % sobre TV abierta en los minutos del programa. Rumbo al Campeonato: solo CDMX, share del mes en curso (domingos). D5A7: solo Monterrey, share desde el estreno. "
                  "— = la plaza no aplica al programa.")
     if omitidos:
         c.setFillColor(RED); c.setFont(FB, 8)

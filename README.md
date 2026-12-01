@@ -12,6 +12,7 @@ Copia actualizada de los PDF que generan los reportes automáticos (fuente: HR M
 | `C4_en_Alerta/` | C4 en Alerta | Diario L–V | C4 |
 | `Rumbo_al_Campeonato/` | Rumbo al Campeonato | Semanal (domingos) | RAC |
 | `Tocando_al_Corazon/` | Tocando al Corazón | Diario L–V | TAC |
+| `D5A7/` | D5A7 (solo Monterrey; estreno 23 nov 2026) | Diario L–V | D5A7 |
 | `Consolidado/` | Todos los programas en un PDF con índice | Diario L–V | este repo (`build_consolidado.py`) |
 
 Los archivos se nombran `<Programa>_Desempeno_<AAAA-MM-DD>.pdf`, donde la fecha es el día de transmisión.
