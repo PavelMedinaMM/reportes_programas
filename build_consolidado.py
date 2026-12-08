@@ -40,6 +40,7 @@ PROGRAMAS = [
     ("Vivalavi", "VLV"),
     ("Telediario_Vespertino", "TDV"),
     ("Tocando_al_Corazon", "TAC"),
+    ("Inaudito", "INA"),
     ("D5A7", "D5A7"),
     ("C4_en_Alerta", "C4"),
     ("Telediario_Nocturno", "TDN"),
@@ -247,7 +248,7 @@ def build_front(reps, W, H, elaborado, F, FB, first_pages, dia, omitidos):
         rects.append((38, bot, W - 38, top))
     c.setStrokeColor(LINE); c.setLineWidth(0.6); c.line(38, y0 - len(reps) * row_h, W - 38, y0 - len(reps) * row_h)
     c.setFillColor(GREY); c.setFont(F, 8)
-    c.drawString(38, 64, "Fuente: HR Media. Share = % sobre TV abierta en los minutos del programa. Rumbo al Campeonato: solo CDMX, share del mes en curso (domingos). D5A7: solo Monterrey, share desde el estreno. "
+    c.drawString(38, 64, "Fuente: HR Media. Share = % sobre TV abierta en los minutos del programa. Rumbo al Campeonato: solo CDMX, share del mes en curso (domingos). D5A7: solo Monterrey, share desde el estreno. Inaudito: solo CDMX y GDL. "
                  "— = la plaza no aplica al programa.")
     if omitidos:
         c.setFillColor(RED); c.setFont(FB, 8)
