@@ -10,7 +10,8 @@
   "Tocando_al_Corazon": "1yyjMfkK3aZdyOorMOpFJFtgicO_I16hd",
   "Vivalavi": "1G2t6ZgV0e1NixlP1u252Ij9F2xE4n1oI",
   "Consolidado": "1L8mwvcQiRqN6fndCcokhk5yHA5HjXhLf",
-  "D5A7": "12AkLYnUkkH0C2VVVaW47L33oYNDYMfbK"
+  "D5A7": "12AkLYnUkkH0C2VVVaW47L33oYNDYMfbK",
+  "Reporte_Ejecutivo": "1hDb7eSUlQJ-w0Ll66OQ2VQYe6DMKpSKI"
  },
  "synced": {
   "C4_en_Alerta/C4_Desempeno_2026-11-10.pdf": "a352df60e2d7ccd3ea9725e91355c5947836bf484bab6c8562af03b11db91900",
@@ -45,6 +46,7 @@
   "Consolidado/Consolidado_Programas_2026-12-02.pdf": "a5ecfabe073cd480d1479a709a728563356243c8130392ff1e55d0932f45332c",
   "Consolidado/Consolidado_Programas_2026-12-03.pdf": "3f7383db74b09d33d9bc24b1f139fa56fa3250e8e70e9d625dc1b559a1c7c556",
   "Consolidado/Consolidado_Programas_2026-12-06.pdf": "4fcb071a5c7b18380fb2269d782e43c372a8b313fe2694f7ef2675bd3ed942a7",
+  "Consolidado/Consolidado_Programas_2026-12-07.pdf": "89fb4274b934bf73fa23edca4e43c755f16d2efc59c2c9ba5d94d158a376c4cd",
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-09.pdf": "e9d5253b26d90394e7853dff6d083b8dd3256f31853cbaf52ed2135b830b4558",
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-10.pdf": "723e3c7f2a69c196e2c55216f2702f43533e8645328865ae2cb25ef40a896c6e",
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-11.pdf": "ba1e2bd2e12cd1e07186ea12418c380ff20fbc7d07f26a878d4f3a63bd1bc3d7",
@@ -63,6 +65,7 @@
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-02.pdf": "b1eb0100e584e488cab4c579b9e4bcb27ad2bb9206701356249aad88c594cf35",
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-03.pdf": "28cde806f7c1c1c61c7e41b298a7a018df2970597aadbdd5ce7a9dc560abc3c8",
   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-04.pdf": "a1c2398c94f5231f1fc7e0b0aa48022d79056a8be7b38681ebdac6a64c6f38bc",
+  "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-07.pdf": "8f1277a729f98df40b5b0c3080d15099cae23526bd5300b08c6a69f0862178f2",
   "D5A7/D5A7_Desempeno_2026-11-23.pdf": "9b23b1c89533a6318051daab48df878cf766d596cd888be1bb6a478a20bd62a6",
   "D5A7/D5A7_Desempeno_2026-11-24.pdf": "5b80a24af513a0330a5ebdba827c1b1adfa59c7a9fb543cfd08d965e55a72aa4",
   "D5A7/D5A7_Desempeno_2026-11-25.pdf": "dd8d74bf8b210378a2175ab42df27bb7eec6480fe922af1d935553083ddf9bad",
@@ -73,6 +76,10 @@
   "D5A7/D5A7_Desempeno_2026-12-02.pdf": "8652ff2bcb90d04c7d8b752f088bd3bc23ee2a1316118a10ab593e7b5100f39f",
   "D5A7/D5A7_Desempeno_2026-12-03.pdf": "5b180db6ccb9d37b2e94abe35e0913760e36e1c3c2d4327c4f33ea1e408b11e4",
   "D5A7/D5A7_Desempeno_2026-12-04.pdf": "944b477eafa7576ee8487b7df2e7f869204de2286a8e325e57b871a43a9ca6bc",
+  "D5A7/D5A7_Desempeno_2026-12-07.pdf": "09d4a359dfed522286c408915c45b4b70257114f29189ec809e49c53e135387b",
+  "Reporte_Ejecutivo/Reporte_Ejecutivo_TV_2026-12-04.pdf": "ac9c3145b117431b224677b5133896bc4630d0bce0ef47ab6ef18aa0a6e1569e",
+  "Reporte_Ejecutivo/Reporte_Ejecutivo_TV_2026-12-05.pdf": "d562615056f440ea028c2e671d15a0d090fea815bc2a8c3b65da086249e1f489",
+  "Reporte_Ejecutivo/Reporte_Ejecutivo_TV_2026-12-06.pdf": "487bc80548fb8314b3ebd3cc85aaa4a78354fecc03ec30e0dd9a6b5c828a976e",
   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-01.pdf": "1cc2b85d5f5db15012cf8c651ea1948d71420d92221354b50c588385f877fe0a",
   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0",
   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-15.pdf": "1b5e556e34a42e212e28b2e89388fe73e7980104f70b79039a1fb9cc11a92564",
@@ -104,6 +111,7 @@
   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-02.pdf": "6a988fa7e55e4e5ae3ab59888d790e19d611aadb49fea348adca28aac0791a52",
   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-03.pdf": "613b4011872337247678381da9e5aaadeb59345a505792b80f1ea794c036d761",
   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-04.pdf": "5a17b614385d9ce0d48535dc5de9d2c07513036c342eaa75484082d78c90ddbf",
+  "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-07.pdf": "9dea385aca81c9ab750b5c297372a025893eb2377f3b7012c8e73d2160ed2fde",
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-02.pdf": "9efb2cf867dfe47ae6b79408ae64c0612fd19f06c8ccf59e2a738250fc3cb50d",
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-06.pdf": "c55d6fd09f42b17f97bd651eef8dcfa119c05617130d51bde6351dbe99dae493",
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-09.pdf": "0f827d36166ae0a890c74c4c6571c89a2f0e115e9de704377ab63d78a8c675d1",
@@ -122,6 +130,7 @@
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-01.pdf": "b2b6a6ccab09662d0e365ba6730392d3de1c096d92b471063f1c87b63f288cc8",
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-02.pdf": "663a293e5148e1531fd8cbcd6523d6a506f129b6bf296aaced1e3d0f13f6583c",
   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-04.pdf": "b583218342a2a05f851680a22e38c2ba9d91ee082ce389116c8dab3a789ea6ff",
+  "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-07.pdf": "76f8ec810460d71b51ccc3f3e9aee7b1e42f3985511d8b916c33e522b24d0beb",
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-06.pdf": "fa29ec72918d319f847fff42862efa7dfce8def8ab47949df0060b775e3676b5",
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-09.pdf": "738225761566d7e89829022baa216c6638042cacb4643caddc8ed6406783d7b2",
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-10.pdf": "97ff256fb18030e23fe5eb8ec2a3a698642ead78eae592f5e061adddd99ff2c5",
@@ -141,6 +150,7 @@
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-02.pdf": "29f728fbc99f1e9192fa2e6ffb9c8180cc27df5a23f35ecf55ea4f4c8e565f3c",
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-03.pdf": "8ca54c50dccd20f313ed7e61a779dd374b64926658293ec739d43b764a0aa854",
   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-04.pdf": "050ce70448ecc418f33a6f332fbd13088d6fb259dcac6db8e0a368e42f58d163",
+  "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-07.pdf": "3732247a09c96a374bd28262f22a168990bf1fb94151e0f2da7243f42dadefd3",
   "Tocando_al_Corazon/TAC_Desempeno_2026-11-18.pdf": "88b1213f4c33604a66ffbf11bc9c51d0c0cde4a2ef278abf059980448dac05cf",
   "Tocando_al_Corazon/TAC_Desempeno_2026-11-19.pdf": "d21fcf7c48bed3d4659ce08032f91b8740913eeefed6f337031f4ae34a65b680",
   "Tocando_al_Corazon/TAC_Desempeno_2026-11-20.pdf": "625ccc8a653f5b777298258ba2fc2c3680f734107f87374aedeefc03ee9973b9",
@@ -154,6 +164,7 @@
   "Tocando_al_Corazon/TAC_Desempeno_2026-12-02.pdf": "c02a47318a9691908bc0bbb356c66d0894b45d4416da560ae79bffb0f7360d4d",
   "Tocando_al_Corazon/TAC_Desempeno_2026-12-03.pdf": "1d380a61ebe3432a5dfb6ba3ce6975cab4349140a8cfd87975b6626e5f9b238a",
   "Tocando_al_Corazon/TAC_Desempeno_2026-12-04.pdf": "33ee13be25e0f7f7e453d56e846ad7393302d422ff9294ed5257fa6150411424",
+  "Tocando_al_Corazon/TAC_Desempeno_2026-12-07.pdf": "82956eab4de5b0fac5913583e4b1cca7c0af3d8c1ffb17163d47a1470af22f68",
   "Vivalavi/Vivalavi_Desempeno_2026-11-09.pdf": "add3cb89dff2b0befcf8c04367d0f473419bd2607f087817e5f2d4110cf6890e",
   "Vivalavi/Vivalavi_Desempeno_2026-11-10.pdf": "629269897d51420aa787351f65bbf4d53bafd865776d58f69fcc04ee86eee994",
   "Vivalavi/Vivalavi_Desempeno_2026-11-11.pdf": "5223eb62c70657d2110ea0fe6f0df16b16e35e3bc9e07be124978267e34263df",
@@ -171,6 +182,7 @@
   "Vivalavi/Vivalavi_Desempeno_2026-12-01.pdf": "1406e1edb6b9ef95964e8ee3cdbfa15fcbac616146686677c7d385a7ab9b50e5",
   "Vivalavi/Vivalavi_Desempeno_2026-12-02.pdf": "e6aa88a5c5d48a2e1ceb1cd25468e2cb874d898d1b49e13d6657cc8b7930303d",
   "Vivalavi/Vivalavi_Desempeno_2026-12-03.pdf": "feda5fff8a925159802613bafed9fa7f09135773d2dd4dfa17fff5b07c4693cf",
-  "Vivalavi/Vivalavi_Desempeno_2026-12-04.pdf": "3034b998d5a4ec861ca9c7699f862f3c1e7533e57ed29ffda9cb125f7d5eba3d"
+  "Vivalavi/Vivalavi_Desempeno_2026-12-04.pdf": "3034b998d5a4ec861ca9c7699f862f3c1e7533e57ed29ffda9cb125f7d5eba3d",
+  "Vivalavi/Vivalavi_Desempeno_2026-12-07.pdf": "337105772d82b768ae6de9558ce33bb3f5b87cc242d2a6dc357089ec70c61257"
  }
 }
