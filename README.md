@@ -36,3 +36,5 @@ Carpeta: https://drive.google.com/drive/folders/1qgFsuxKbj7mmx99L0nS-kKLXwDvHUQ1
 Una tarea programada (L–V 10:45) sube a Drive los PDF nuevos o modificados. `drive_sync.json` guarda el estado
 sincronizado (sha256 por archivo) y `python3 drive_plan.py` lista lo pendiente. Si una carpeta de programa es nueva,
 créala en Drive y agrega su ID a `drive_folders`.
+`python3 drive_plan.py --folder <Subcarpeta>` (y `--commit --folder <Subcarpeta>`) limita el plan a una subcarpeta sin tocar
+el estado de las demás. Lo usa el Reporte Ejecutivo (L–V 9:40) para sincronizar `Reporte_Ejecutivo/` por su cuenta, antes que el resto.
