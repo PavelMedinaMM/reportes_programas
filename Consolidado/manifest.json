@@ -515,5 +515,25 @@
   ],
   "paginas": 164,
   "elaborado": "2026-12-10"
+ },
+ "2026-12-10": {
+  "archivo": "Consolidado/Consolidado_Programas_2026-12-10.pdf",
+  "corte": "2026-12-10",
+  "entradas": {
+   "Inaudito/Inaudito_Desempeno_2026-12-10.pdf": "aaee8f860927cb9871a32443561493771660f569711e0776d226ab4063f73b76",
+   "D5A7/D5A7_Desempeno_2026-12-10.pdf": "1d5d7a3b889e1c8bd5bcccf9d8d78fdfa06f7c8eb6974da87f96a8eed992e688",
+   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-06.pdf": "e647be7be0f5d9fcdad221600f6ed3d0fd3459aa8ce7014f41a105a0c23d7f6d"
+  },
+  "omitidos": [
+   "Telediario Matutino",
+   "Vivalavi",
+   "Telediario Vespertino",
+   "Tocando al Corazón",
+   "C4 en Alerta",
+   "Telediario Nocturno",
+   "Cuando los Ángeles Caen"
+  ],
+  "paginas": 41,
+  "elaborado": "2026-12-11"
  }
 }
