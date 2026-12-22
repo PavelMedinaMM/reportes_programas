@@ -4,72 +4,80 @@
   "corte": "2026-11-02",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-02.pdf": "34b219e87771c10f4f0368808ac1657ed8066cf8e77c663ee678aae35fb344f4",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-02.pdf": "4b8a777e1fba5d5b2aed522375ccd7df78fde4f73c0b7874a8dd980fcd653940",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-02.pdf": "9efb2cf867dfe47ae6b79408ae64c0612fd19f06c8ccf59e2a738250fc3cb50d",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-01.pdf": "1cc2b85d5f5db15012cf8c651ea1948d71420d92221354b50c588385f877fe0a"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 53,
-  "elaborado": "2026-11-23"
+  "paginas": 76,
+  "elaborado": "2026-12-22"
  },
  "2026-11-03": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-03.pdf",
   "corte": "2026-11-03",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-03.pdf": "4e35e89928ee718494524419aa6b86fc82276ae8edb4433404221b2fd65edcff",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-03.pdf": "0ca2168e5de1fa2bbf56e48b091c69b7c98d7ae6230d78a33948a5d4a61f5220",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-01.pdf": "1cc2b85d5f5db15012cf8c651ea1948d71420d92221354b50c588385f877fe0a"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Telediario Nocturno",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 33,
-  "elaborado": "2026-11-23"
+  "paginas": 56,
+  "elaborado": "2026-12-22"
  },
  "2026-11-04": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-04.pdf",
   "corte": "2026-11-04",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-04.pdf": "3a28122624f92237b503d7f1aee38e8b36700b8b273f143e5b9ef4378ed879f2",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-04.pdf": "fe6276dfe81e1b0b0e5a4275cbf05312dfb3bd0cefdee8c45fec125f0042d2d2",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-01.pdf": "1cc2b85d5f5db15012cf8c651ea1948d71420d92221354b50c588385f877fe0a"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Telediario Nocturno",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 33,
-  "elaborado": "2026-11-23"
+  "paginas": 56,
+  "elaborado": "2026-12-22"
  },
  "2026-11-05": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-05.pdf",
   "corte": "2026-11-05",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-05.pdf": "579fb0b83da4d09742d68a0555e33b12eb1cafd104cd9cc01f6e23b95f59ce41",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-05.pdf": "14c34dd400a2f48807869e9ed9a744469fb6f458c792c73d202a6f96117f2e01",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-01.pdf": "1cc2b85d5f5db15012cf8c651ea1948d71420d92221354b50c588385f877fe0a"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Telediario Nocturno",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 33,
-  "elaborado": "2026-11-23"
+  "paginas": 56,
+  "elaborado": "2026-12-22"
  },
  "2026-11-06": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-08.pdf",
@@ -77,17 +85,19 @@
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-06.pdf": "de55d496d9856b48821d004eb66bc6b03d7cdf7cfae834ed1ab566f3a24b2bbe",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-06.pdf": "fa29ec72918d319f847fff42862efa7dfce8def8ab47949df0060b775e3676b5",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-06.pdf": "e1decf8b169c4d78cee744f14ac4400bf75efe9597d8a5a149e814f540e28c81",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-06.pdf": "c55d6fd09f42b17f97bd651eef8dcfa119c05617130d51bde6351dbe99dae493",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0"
   },
   "omitidos": [
    "Vivalavi",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 73,
-  "elaborado": "2026-11-23"
+  "paginas": 96,
+  "elaborado": "2026-12-22"
  },
  "2026-11-09": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-09.pdf",
@@ -96,16 +106,18 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-09.pdf": "53e5e55a38d70b28a934673e1facec03797f2afe17f58ab633f4fce4e3256851",
    "Vivalavi/Vivalavi_Desempeno_2026-11-09.pdf": "add3cb89dff2b0befcf8c04367d0f473419bd2607f087817e5f2d4110cf6890e",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-09.pdf": "738225761566d7e89829022baa216c6638042cacb4643caddc8ed6406783d7b2",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-09.pdf": "91fb342c0a6aa241e3f47f4fa08b06dd14c902b7a08e133f38625b9c22bbf511",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-09.pdf": "0f827d36166ae0a890c74c4c6571c89a2f0e115e9de704377ab63d78a8c675d1",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-09.pdf": "e9d5253b26d90394e7853dff6d083b8dd3256f31853cbaf52ed2135b830b4558",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0"
   },
   "omitidos": [
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta"
   ],
-  "paginas": 113,
-  "elaborado": "2026-11-23"
+  "paginas": 136,
+  "elaborado": "2026-12-22"
  },
  "2026-11-10": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-10.pdf",
@@ -114,16 +126,18 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-10.pdf": "5af44f0665677636764caac839f299fcd917f4bd580bd06b89b7931bf45b326e",
    "Vivalavi/Vivalavi_Desempeno_2026-11-10.pdf": "629269897d51420aa787351f65bbf4d53bafd865776d58f69fcc04ee86eee994",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-10.pdf": "97ff256fb18030e23fe5eb8ec2a3a698642ead78eae592f5e061adddd99ff2c5",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-10.pdf": "39808770c0f6f27bec74bafa205c7b5df01ae8ad3413fd8d13313b5217779b92",
    "C4_en_Alerta/C4_Desempeno_2026-11-10.pdf": "a352df60e2d7ccd3ea9725e91355c5947836bf484bab6c8562af03b11db91900",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-10.pdf": "bb16f1f77cf88e68775a70ba81acb9df29b490350c328c3a9ff6ae53daa331e0",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-10.pdf": "723e3c7f2a69c196e2c55216f2702f43533e8645328865ae2cb25ef40a896c6e",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0"
   },
   "omitidos": [
-   "Tocando al Corazón"
+   "Inaudito",
+   "D5A7"
   ],
-  "paginas": 133,
-  "elaborado": "2026-11-23"
+  "paginas": 156,
+  "elaborado": "2026-12-22"
  },
  "2026-11-11": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-11.pdf",
@@ -132,16 +146,18 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-11.pdf": "2f34ccfab5125e4cb2b75281f79749cc817096d16d581e45090fbc59930104eb",
    "Vivalavi/Vivalavi_Desempeno_2026-11-11.pdf": "5223eb62c70657d2110ea0fe6f0df16b16e35e3bc9e07be124978267e34263df",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-11.pdf": "025c988b9a16800c17467bc80b5e5945861893dabdf01f92cd18b31888eba891",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-11.pdf": "d5c7ff66b550b260f6468f2826f3a134e5e506e29fba900a252edbabb7f6cc09",
    "C4_en_Alerta/C4_Desempeno_2026-11-11.pdf": "4e80d7b45cfe7750a659d8c6bb92a30fbeecef2c2212176e30376f322f3dc4ae",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-11.pdf": "57de2f1b90d2b23d5d451922c250b5a820190cd0ba3983ba5ef9586f9d709f35",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-11.pdf": "ba1e2bd2e12cd1e07186ea12418c380ff20fbc7d07f26a878d4f3a63bd1bc3d7",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0"
   },
   "omitidos": [
-   "Tocando al Corazón"
+   "Inaudito",
+   "D5A7"
   ],
-  "paginas": 133,
-  "elaborado": "2026-11-23"
+  "paginas": 156,
+  "elaborado": "2026-12-22"
  },
  "2026-11-12": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-12.pdf",
@@ -150,34 +166,38 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-12.pdf": "f55334bab6cef162276472f687cff31a36e24c1d5596313b9ffaabd7925bb6a6",
    "Vivalavi/Vivalavi_Desempeno_2026-11-12.pdf": "4cba16e83f967a995dd9507484f370ee0c2c433341cbac7596b6b75cad76e4be",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-12.pdf": "7699b452e9578b7a2edef0911e8ca02c5dc8a6018645a8c74527bb2cd7b8ebd1",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-12.pdf": "70fa9cc62cc02808c8ce986fbee0c935f5c24110a91b74ed0c9ae5c1af54e704",
    "C4_en_Alerta/C4_Desempeno_2026-11-12.pdf": "422abee19cb7e0b1df3df78deed0a8b3eefc78316e3a6626b38699898ed779ea",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-12.pdf": "e54ed078cd6ce50219deda92ee063e0812963dd3dd43bf31dbb432e93052d3b3",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-12.pdf": "55605560677e8a5f051c5c064fedfc4c67daa858e7c5eae380ed7681038e58ca",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-08.pdf": "41a8504afef85ecafe4445d56f5cd2c55642aa6bd200ec761470ad899148b5c0"
   },
   "omitidos": [
-   "Tocando al Corazón"
+   "Inaudito",
+   "D5A7"
   ],
-  "paginas": 133,
-  "elaborado": "2026-11-23"
+  "paginas": 156,
+  "elaborado": "2026-12-22"
  },
  "2026-11-13": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-15.pdf",
   "corte": "2026-11-15",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-13.pdf": "c30d00985422552f91e2293f92150423c1c5a5790ac2d6d53a79d4476da3db1c",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-13.pdf": "1f43eb46968fd41ca171c76d761850b7d511e6f1765c18f10000b4de3164624f",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-15.pdf": "1b5e556e34a42e212e28b2e89388fe73e7980104f70b79039a1fb9cc11a92564"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Telediario Nocturno",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 33,
-  "elaborado": "2026-11-23"
+  "paginas": 56,
+  "elaborado": "2026-12-22"
  },
  "2026-11-16": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-16.pdf",
@@ -186,34 +206,38 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-16.pdf": "898aecec0da05c535c279f4d763053dc428c84f005e55c4f3ee3a92dc540aea9",
    "Vivalavi/Vivalavi_Desempeno_2026-11-16.pdf": "582e0d1a590aaadc6e02cbc2407b903dcf8938cf0d19aa4c3729faa6ebac19fa",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-11-16.pdf": "7c11e45dd58afe64710d49666c925015f61e94edad2804dc7dc025ffac51107b",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-16.pdf": "2588a23393b22f17182beac9f8e31067413fae0e07736afe827b473402bad15b",
    "C4_en_Alerta/C4_Desempeno_2026-11-16.pdf": "c4fdafe8c9933d1db7485ad948817949878b8bf0e578f1e1e9f805c618ddea0e",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-11-16.pdf": "c44d8f483d7dc827c5c199950f3be47ea174597455bc400803102da68bacf5f5",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-11-16.pdf": "720a34b1bec9f8ba92d4a092d3ca774a7dbaa34820d15656b02c1c2bdc06ce14",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-15.pdf": "1b5e556e34a42e212e28b2e89388fe73e7980104f70b79039a1fb9cc11a92564"
   },
   "omitidos": [
-   "Tocando al Corazón"
+   "Inaudito",
+   "D5A7"
   ],
-  "paginas": 133,
-  "elaborado": "2026-11-23"
+  "paginas": 156,
+  "elaborado": "2026-12-22"
  },
  "2026-11-17": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-17.pdf",
   "corte": "2026-11-17",
   "entradas": {
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-11-17.pdf": "85a6d3673bca21caa5db111f030f359ff95b3ddac4e735bb953f36076508d1e9",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-11-17.pdf": "11e1ee4eefa351d329ecf1eefc3539cc8337907a72d4bb4282e408a9c599651f",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-11-15.pdf": "1b5e556e34a42e212e28b2e89388fe73e7980104f70b79039a1fb9cc11a92564"
   },
   "omitidos": [
    "Vivalavi",
    "Telediario Vespertino",
-   "Tocando al Corazón",
+   "Inaudito",
+   "D5A7",
    "C4 en Alerta",
    "Telediario Nocturno",
    "Cuando los Ángeles Caen"
   ],
-  "paginas": 33,
-  "elaborado": "2026-11-23"
+  "paginas": 56,
+  "elaborado": "2026-12-22"
  },
  "2026-11-18": {
   "archivo": "Consolidado/Consolidado_Programas_2026-11-18.pdf",
@@ -651,5 +675,24 @@
   "omitidos": [],
   "paginas": 181,
   "elaborado": "2026-12-21"
+ },
+ "2026-12-21": {
+  "archivo": "Consolidado/Consolidado_Programas_2026-12-21.pdf",
+  "corte": "2026-12-21",
+  "entradas": {
+   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-21.pdf": "1a830bafe94fce3d8a1658ce41c963c5e4de816fe7648073817c9c6bd451fa42",
+   "Vivalavi/Vivalavi_Desempeno_2026-12-21.pdf": "eaf8b0d22b7b78652cb6d93fa8c6f962166529a0c677c65fa6c832ea0977061d",
+   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-21.pdf": "59ea14ce92564c0bfa8dc5ac67fb81b06f5c4f1663b419651ddd74e339298f3a",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-12-21.pdf": "012e1c02ed261d7d18895327f51c77610d3fab5d308c72fe2b51df93db04b61f",
+   "Inaudito/Inaudito_Desempeno_2026-12-21.pdf": "473c3cae929bc739610b9d96a09f6f17324b31a55f07b3aca6adcaa65b643f44",
+   "D5A7/D5A7_Desempeno_2026-12-21.pdf": "45b2e8753fef0471892a4b96502e621f4f51cab0076fd7b298052faaa0278857",
+   "C4_en_Alerta/C4_Desempeno_2026-12-21.pdf": "f46d3f3f22b371bff02ae6de86fc75600b5e26f1eb3a2b721f4fa06e48a03c9d",
+   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-21.pdf": "67a0ff007fcf08a862b1fb01ff7d79fbbbbe8e8d1cd4ec93bd47c30f82890561",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-21.pdf": "d03ef20fba1f1927b927c2d452a0f2e7e146528eeb6b038a77da21a2e072ac04",
+   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-20.pdf": "848c1d62c812d003de2aa27bd9ae1053a514a8321c026e6c72fb582075dac6c6"
+  },
+  "omitidos": [],
+  "paginas": 181,
+  "elaborado": "2026-12-22"
  }
 }
