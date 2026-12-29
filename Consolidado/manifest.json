@@ -743,14 +743,34 @@
    "Inaudito/Inaudito_Desempeno_2026-12-25.pdf": "04af58cba1e49f140e652e13ad6446d2ff19463344a06c3b32cee65b5b4c3322",
    "D5A7/D5A7_Desempeno_2026-12-25.pdf": "7a46c22628b252444c1a4377cf9bffec7d2dcee75a240289b73bdec8651dbda0",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-25.pdf": "9c547d5f914457534bd829bfd6d3744a04dcdd69b8f3a4df7435c4f924067aaf",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-25.pdf": "5c0c642dc919caf5aae10b45c27b2c64744aa2141bf33c0523c6cfc5d687ad9e",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-27.pdf": "63b36eb6e7ff8ff5c7cbd4b3fd9335f49c732104f75a7220e99c87b7162e285d"
   },
   "omitidos": [
    "Telediario Matutino",
-   "C4 en Alerta",
-   "Cuando los Ángeles Caen"
+   "C4 en Alerta"
   ],
-  "paginas": 124,
-  "elaborado": "2026-12-28"
+  "paginas": 144,
+  "elaborado": "2026-12-29"
+ },
+ "2026-12-28": {
+  "archivo": "Consolidado/Consolidado_Programas_2026-12-28.pdf",
+  "corte": "2026-12-28",
+  "entradas": {
+   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-28.pdf": "ac23c779a89c5d298e44f67a9a49c6dc94d071df12a3e02c5ddce09fae4b01fa",
+   "Vivalavi/Vivalavi_Desempeno_2026-12-28.pdf": "c5f2a3bd22c460ac4cb0583c90359637d0abf251473ff2bdd4684257fcb387b5",
+   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-28.pdf": "3fd89e6259492828072ee6c37fc84d5c93ca572c58c8addf74e60154f64180c1",
+   "Inaudito/Inaudito_Desempeno_2026-12-28.pdf": "fb7c760dbb0e157d7f6f599ceef9e10afedf91ad1d81ff040986c240f10fb046",
+   "D5A7/D5A7_Desempeno_2026-12-28.pdf": "bf73a43f148d2d0737396010bc1dcd038c3369ad6e77730b0040a763373309d0",
+   "C4_en_Alerta/C4_Desempeno_2026-12-28.pdf": "a362f469c58001000bb366e3341d8b7b4f72a5809e8bb7dc226c0472e04ccd12",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-28.pdf": "d086de40b922fd062657a5d2fefb75648b286ea095482c9a7ee172b67258d1b9",
+   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-27.pdf": "63b36eb6e7ff8ff5c7cbd4b3fd9335f49c732104f75a7220e99c87b7162e285d"
+  },
+  "omitidos": [
+   "Tocando al Corazón",
+   "Telediario Nocturno"
+  ],
+  "paginas": 138,
+  "elaborado": "2026-12-29"
  }
 }
