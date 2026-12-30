@@ -760,17 +760,35 @@
    "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-28.pdf": "ac23c779a89c5d298e44f67a9a49c6dc94d071df12a3e02c5ddce09fae4b01fa",
    "Vivalavi/Vivalavi_Desempeno_2026-12-28.pdf": "c5f2a3bd22c460ac4cb0583c90359637d0abf251473ff2bdd4684257fcb387b5",
    "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-28.pdf": "3fd89e6259492828072ee6c37fc84d5c93ca572c58c8addf74e60154f64180c1",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-12-28.pdf": "8393b9ebe4a0d2c1f80cd22f0d0dcd210a07fdd52ee234e13e390927df2511d3",
    "Inaudito/Inaudito_Desempeno_2026-12-28.pdf": "fb7c760dbb0e157d7f6f599ceef9e10afedf91ad1d81ff040986c240f10fb046",
    "D5A7/D5A7_Desempeno_2026-12-28.pdf": "bf73a43f148d2d0737396010bc1dcd038c3369ad6e77730b0040a763373309d0",
    "C4_en_Alerta/C4_Desempeno_2026-12-28.pdf": "a362f469c58001000bb366e3341d8b7b4f72a5809e8bb7dc226c0472e04ccd12",
+   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-28.pdf": "9e3ea6546e86002d09f081a107a7fc5d42c12d58c9cf427c4f8014b1b6e743cd",
    "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-28.pdf": "d086de40b922fd062657a5d2fefb75648b286ea095482c9a7ee172b67258d1b9",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-27.pdf": "63b36eb6e7ff8ff5c7cbd4b3fd9335f49c732104f75a7220e99c87b7162e285d"
   },
-  "omitidos": [
-   "Tocando al Corazón",
-   "Telediario Nocturno"
-  ],
-  "paginas": 138,
-  "elaborado": "2026-12-29"
+  "omitidos": [],
+  "paginas": 181,
+  "elaborado": "2026-12-30"
+ },
+ "2026-12-29": {
+  "archivo": "Consolidado/Consolidado_Programas_2026-12-29.pdf",
+  "corte": "2026-12-29",
+  "entradas": {
+   "Telediario_Matutino/Telediario_Matutino_Desempeno_2026-12-29.pdf": "94a2a318ee59744d1c9ca8121cb11690ab77a56394b1681a69002496617a1908",
+   "Vivalavi/Vivalavi_Desempeno_2026-12-29.pdf": "b145bde07c2d4b7b1bba7aafb7ec26bf56bd7413f82310574e49abd048be76fa",
+   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-29.pdf": "4997c093000f3d0b78407a029e29d6c5abfe29b3a6f980d7de09264e427b4136",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-12-29.pdf": "9de2c1322fbc2aa88033852d8bfa391b9c4cd1a33e456a9f4345ae489d202045",
+   "Inaudito/Inaudito_Desempeno_2026-12-29.pdf": "4b1d40852db3d687b0ac322b08a104a3f4bd9c380acef4bbda9f6044aafb543a",
+   "D5A7/D5A7_Desempeno_2026-12-29.pdf": "da5f353ffd1d8803f67b0dc1abbf9f00a4d056a3e05fbed543152f88ca2d70d6",
+   "C4_en_Alerta/C4_Desempeno_2026-12-29.pdf": "6442b8ce94bf782ec46e6d2147b91d2144f28916fe1b218602e30009d26647da",
+   "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-29.pdf": "4a6cb9642fb6d2362226c2169271014073c0f08749aebd1de9b37dda97bb485a",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-29.pdf": "782fd541a4f7a4c11e8c2bfe31e6ba2d673533e8b99f68ce0520ba90cb3c727e",
+   "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-27.pdf": "63b36eb6e7ff8ff5c7cbd4b3fd9335f49c732104f75a7220e99c87b7162e285d"
+  },
+  "omitidos": [],
+  "paginas": 181,
+  "elaborado": "2026-12-30"
  }
 }
