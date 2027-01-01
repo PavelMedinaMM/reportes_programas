@@ -795,20 +795,20 @@
   "archivo": "Consolidado/Consolidado_Programas_2026-12-30.pdf",
   "corte": "2026-12-30",
   "entradas": {
+   "Vivalavi/Vivalavi_Desempeno_2026-12-30.pdf": "5d102d0200076a701de482fceb181d3fafc2e84ef18408ddd001f051429fdb45",
+   "Telediario_Vespertino/Telediario_Vespertino_Desempeno_2026-12-30.pdf": "4b21d8840a246349c9335df09c02a6ca392b7d96bfa6535750aa4b0deb53b8d5",
+   "Tocando_al_Corazon/TAC_Desempeno_2026-12-30.pdf": "05321dd49f2a57846d250c867047fc6da221f0a09ce6ce7e2d6b3201e8f28273",
+   "Inaudito/Inaudito_Desempeno_2026-12-30.pdf": "bfb0cb7ccf1cad6e165b88680e282305b3e182a6bc419d6a4bcbbe7c7968efc8",
    "D5A7/D5A7_Desempeno_2026-12-30.pdf": "038ee0dfee83c0b2f5716937b63821c6838977072477ed8ffb216b5c492d59b9",
+   "C4_en_Alerta/C4_Desempeno_2026-12-30.pdf": "f6ed4d50efaead6cde1fce6f930cab9e48b20952a240d3520f7fe31640be0c5d",
    "Telediario_Nocturno/Telediario_Nocturno_Desempeno_2026-12-30.pdf": "91fee7f14a3606dce1e37a7ec90b3fe94e7caff058c7b2cf3b2fab2624eeac94",
+   "Cuando_los_Angeles_Caen/CLAC_Desempeno_2026-12-30.pdf": "60b12c7d745734f3aa7b02a750aea7306a1488b26c8c40569ef9c9f5a7e2b5fe",
    "Rumbo_al_Campeonato/Rumbo_al_Campeonato_Desempeno_2026-12-27.pdf": "63b36eb6e7ff8ff5c7cbd4b3fd9335f49c732104f75a7220e99c87b7162e285d"
   },
   "omitidos": [
-   "Telediario Matutino",
-   "Vivalavi",
-   "Telediario Vespertino",
-   "Tocando al Corazón",
-   "Inaudito",
-   "C4 en Alerta",
-   "Cuando los Ángeles Caen"
+   "Telediario Matutino"
   ],
-  "paginas": 44,
-  "elaborado": "2026-12-31"
+  "paginas": 161,
+  "elaborado": "2027-01-01"
  }
 }
